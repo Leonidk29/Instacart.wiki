@@ -1,6 +1,8 @@
-* Initial setup(Github, searching for project, thinking about gouals etc): Everyone 6h.
+Time is for everyone.
 
-* Data Understanding: Everyone 2h.
+* Initial setup(Github, searching for project, thinking about gouals etc): 6h.
+
+* Data Understanding: 2h.
 
 * Data cleaning and formating: 2h
 
@@ -15,3 +17,5 @@
 * Optimising the best model: 2h
 
 * Writing a summary: 2h
+
+* Creating poster: 6h
