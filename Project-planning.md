@@ -1,6 +1,4 @@
-Each member will do those things almost equally. 
-
-Those are time contribution per person.
+These are our contributions per person.
 
 * Initial setup(Github, searching for project, thinking about goals etc): 5h.
 
