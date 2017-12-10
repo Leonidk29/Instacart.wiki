@@ -50,6 +50,6 @@ Build an effective model to predict which products an Instacart consumer will pu
 Make a poster to illustrate and show the effectiveness of the model.
 
 ## Data Mining Success Criteria
-The model produces a mean F-score higher than 0.3989240 on the first 33% of the test data which was used to make the public leaderboard in the Kaggle competition. This would have been equivalent to getting a position of 500 or better on the public leaderboard.
-The technical quality of the project receives a grade of at least 9 points out of 10 from the lecturers in the 2017 Data Mining Course at the University of Tartu.
+The model produces a mean F-score higher than 0.3989240 on the first 33% of the test data which was used to make the public leaderboard in the Kaggle competition. This would have been equivalent to getting a position of 500 or better on the public leaderboard.  
+The technical quality of the project receives a grade of at least 9 points out of 10 from the lecturers in the 2017 Data Mining Course at the University of Tartu.  
 The poster for the project receives a grade of at least 9 points out of 10 from the lecturers in the 2017 Data Mining Course at the University of Tartu.
