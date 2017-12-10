@@ -1,11 +1,11 @@
 #  Gathering data
-## o	Outline data requirements
+## Outline data requirements
 We need data about customers purchase history. Minimal data that we need to make predictions is to know for every customer which products they have previously purchased.
-## o	Verify data availability
+## Verify data availability
 The data is available at https://www.kaggle.com/c/instacart-market-basket-analysis/data.
-## o	Define selection criteria
+## Define selection criteria
 We will be using files provided here: https://www.kaggle.com/c/instacart-market-basket-analysis/data. The dataset is a relational set of files describing customers’ orders over time. Most relevant to this project is probably file order_products_*.csv which specifies which products were purchased in each order. The file contains fields order_id, product_id, add_to_card_order, reordered. Last field shows whether the customer has a previous order that contains this products.
-## ·         Describing data
+## Describing data
 The dataset consists of 6 csv file:
 aisles.csv – has two fields – aisle_id, aisle
 departments.csv – has two fields – department_id, department
@@ -29,7 +29,7 @@ aisle_id = aisle identifier, nominal
 department_id = department identifier, nominal
 aisle = the name of the aisle, nominal
 department = the name of the department, nominal
-·         Exploring data
+## Exploring data
 Number of different users (in orders.csv): 206209
 Average number of orders made by a customer: 16.59037
 Max order size made by a customer: 100
@@ -40,5 +40,5 @@ Number of aisles: 134
 Number of products never reordered (in order_products_train): 8947
 Average number of times a product was reordered (by different customers): 21.18508
 Maximum number of times a product was reordered (by different customers): 16557 (Banana)
-·         Verifying data quality
-		Couldn’t find any signs that would indicate data quality problems.
+## Verifying data quality
+Couldn’t find any signs that would indicate data quality problems.
