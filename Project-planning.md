@@ -1,4 +1,6 @@
-Time is for everyone.
+Each member will do those things almost equally. 
+
+Those are hour contribution per person.
 
 * Initial setup(Github, searching for project, thinking about gouals etc): 6h.
 
