@@ -6,3 +6,5 @@ Welcome to the Instacart wiki!
 [Data understanding](https://github.com/Leonidk29/Instacart/wiki/Data-understanding)
 
 [Project planning](https://github.com/Leonidk29/Instacart/wiki/Project-planning)
+
+Link to kernel: https://www.kaggle.com/leonidt/data-mining-school-project
